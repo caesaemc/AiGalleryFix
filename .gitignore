@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+
+# Xcode / Swift
+DerivedData/
+*.xcuserdata/
+*.xcuserstate
+
+# Swift Package Manager
+.build/
+
+# Local environment
+.env
+.env.*
